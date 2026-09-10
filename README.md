@@ -5,14 +5,14 @@
 <h1 align="center">observability-checklist</h1>
 
 <p align="center">
-  <strong>EN</strong> Metrics, logs, and traces checklist + golden signals<br/>
-  <strong>PT</strong> Checklist de métricas, logs e traces + golden signals
+  <strong>EN</strong> Practical checklist for metrics, logs, and traces<br/>
+  <strong>PT</strong> Checklist prático para métricas, logs e traces
 </p>
 
 <p align="center">
   <a href="https://github.com/manansbdb/observability-checklist/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge" alt="MIT" /></a>
   <img src="https://img.shields.io/badge/lang-EN%20%7C%20PT-3b82f6?style=for-the-badge" alt="EN PT" />
-  <img src="https://img.shields.io/badge/observability-f97316?style=for-the-badge" alt="observability" />
+  <img src="https://img.shields.io/badge/Observability-0ea5e9?style=for-the-badge" alt="Observability" />
   <a href="#support--apoio"><img src="https://img.shields.io/badge/donate-BTC-f59e0b?style=for-the-badge" alt="Donate BTC" /></a>
 </p>
 
@@ -22,18 +22,22 @@
 
 | English | Português |
 |---------|-----------|
-| An **observability checklist** covering metrics, logs, and traces, plus golden-signals notes. | Um **checklist de observabilidade** (métricas, logs, traces) e notas de golden signals. |
-| Run through `CHECKLIST.md` before declaring a service production-ready. | Percorre `CHECKLIST.md` antes de declarar um serviço pronto para produção. |
+| Practical checklist for metrics, logs, and traces. | Checklist prático para métricas, logs e traces. |
+| Free templates/checklists you copy into your own docs — no paid services. | Templates/checklists gratuitos para copiares — sem serviços pagos. |
 
 ```mermaid
 flowchart LR
-  A["📊 Metrics"] --> D["✅ Observable"]
-  B["📜 Logs"] --> D
-  C["🔎 Traces"] --> D
-  style A fill:#f97316,stroke:#c2410c,color:#fff
-  style B fill:#2563eb,stroke:#1d4ed8,color:#fff
-  style C fill:#a855f7,stroke:#6d28d9,color:#fff
-  style D fill:#22c55e,stroke:#15803d,color:#fff
+  A["📡 Signals"] --> B["📊 Metrics"]
+  A --> C["📝 Logs"]
+  A --> D["🧵 Traces"]
+  B --> E["✅ Actionable alerts"]
+  C --> E
+  D --> E
+  style A fill:#0ea5e9,stroke:#0369a1,color:#fff
+  style B fill:#3b82f6,stroke:#1d4ed8,color:#fff
+  style C fill:#f59e0b,stroke:#b45309,color:#fff
+  style D fill:#8b5cf6,stroke:#6d28d9,color:#fff
+  style E fill:#22c55e,stroke:#15803d,color:#fff
 ```
 
 ---
@@ -47,18 +51,19 @@ git clone https://github.com/manansbdb/observability-checklist.git
 cd observability-checklist
 ```
 
-### 2) Apply / Aplica
+### 2) Use the checklist / Usa o checklist
 
 ```bash
-mkdir -p /path/to/your-project/docs/observability
-cp CHECKLIST.md /path/to/your-project/docs/observability/
-cp examples/golden-signals.md /path/to/your-project/docs/observability/
+# open the bilingual checklist
+open CHECKLIST.md   # or: code CHECKLIST.md
+# optional notes
+open examples/golden-signals.md
 ```
 
 ### Requirements / Requisitos
 
 - `git`
-- No runtime dependencies (works with any metrics/logs/traces stack)
+- A markdown viewer / editor
 
 ---
 
@@ -66,7 +71,8 @@ cp examples/golden-signals.md /path/to/your-project/docs/observability/
 
 ```bash
 git clone https://github.com/manansbdb/observability-checklist.git
-# tick items in CHECKLIST.md; read examples/golden-signals.md
+cd observability-checklist
+# start with CHECKLIST.md + examples/golden-signals.md
 ```
 
 ---
@@ -75,8 +81,8 @@ git clone https://github.com/manansbdb/observability-checklist.git
 
 | Path | Purpose / Função |
 |------|------------------|
-| `CHECKLIST.md` | Observability checklist |
-| `examples/golden-signals.md` | Latency/traffic/errors/saturation |
+| `CHECKLIST.md` | Full bilingual checklist / Checklist bilingue completo |
+| `examples/golden-signals.md` | Golden signals notes / Notas dos golden signals |
 | `SUPPORT.md` | Donations / Doações |
 
 ---
